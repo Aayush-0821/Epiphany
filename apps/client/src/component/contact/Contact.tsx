@@ -1,5 +1,5 @@
-import ContactV2 from "./V2/ContactV2";
+import ContactV1 from "./V1/ContactV1";
 
 export default function Contact() {
-  return <ContactV2 />;
+  return <ContactV1 />;
 }

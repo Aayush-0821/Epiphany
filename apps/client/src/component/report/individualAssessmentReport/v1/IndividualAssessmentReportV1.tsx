@@ -458,81 +458,89 @@ function IndividualAssessmentReportV1({
         </select>
       </div>
 
-      <div className="bg-neutral-900 border border-neutral-800 rounded-lg overflow-hidden">
-        <table className="w-full text-sm">
-          <thead className="bg-neutral-800 text-neutral-400">
-            <tr>
-              <th className="px-4 py-3 text-left">Student</th>
-              <th className="px-4 py-3">Roll No</th>
-              <th className="px-4 py-3">Marks</th>
-              <th className="px-4 py-3">Ip</th>
-              <th className="px-4 py-3">Status</th>
-              <th className="px-4 py-3 text-right">Download Report</th>
-            </tr>
-          </thead>
-          <tbody>
-            {assessmentInfo
-              .filter((row) => {
-                // Search filter: name, roll number, email
-                console.log(row);
-                console.log(statusFilter);
-                const term = searchTerm.toLowerCase();
-                const matchesSearch =
-                  row.student.name.toLowerCase().includes(term) ||
-                  row.student.rollNumber.toLowerCase().includes(term) ||
-                  row.student.email.toLowerCase().includes(term);
+<div className="bg-neutral-900 border border-neutral-800 rounded-xl overflow-hidden">
+  <table className="w-full table-fixed text-sm">
+    <thead className="bg-neutral-800/80 text-neutral-400">
+      <tr>
+        <th className="w-[28%] px-6 py-4 text-left font-medium">
+          Student
+        </th>
 
-                // Status filter
-                const matchesStatus =
-                  !statusFilter || row.proctoringStatus === statusFilter;
+        <th className="w-[18%] px-6 py-4 text-center font-medium">
+          Roll No
+        </th>
 
-                return matchesSearch && matchesStatus;
-              })
-              .map((row, i) => (
-                <tr
-                  key={i}
-                  className="border-t border-neutral-800 hover:bg-neutral-800/40"
-                >
-                  <td className="px-4 py-3 text-white">{row.student.name}</td>
-                  <td className="px-4 py-3 text-neutral-300">
-                    {row.student.rollNumber}
-                  </td>
-                  <td className="px-4 py-3 text-neutral-300">
-                    {row.totalMarks}
-                  </td>
-                  <td className="px-4 py-3">
-                    <span className="px-2 py-1 rounded text-xs text-neutral-300 font-medium">
-                      {row.studentIp}
-                    </span>
-                  </td>
-                  <td className="px-4 py-3">
-                    <span
-                      className="px-2 py-1 rounded text-xs font-medium"
-                      style={{
-                        backgroundColor:
-                          STATUS_COLORS[row.proctoringStatus] + "22",
-                        color: STATUS_COLORS[row.proctoringStatus],
-                      }}
-                    >
-                      {row.proctoringStatus === "NOT_CHEATED"
-                        ? "HONEST"
-                        : "CHEATED"}
-                    </span>
-                  </td>
+        <th className="w-[12%] px-6 py-4 text-center font-medium">
+          Marks
+        </th>
 
-                  <td className="px-4 py-3 text-right">
-                    <button
-                      onClick={() => downloadStudentReport(row)}
-                      className="text-sm cursor-pointer text-blue-400 hover:underline"
-                    >
-                      Download PDF
-                    </button>
-                  </td>
-                </tr>
-              ))}
-          </tbody>
-        </table>
-      </div>
+        <th className="w-[24%] px-6 py-4 text-center font-medium">
+          IP Address
+        </th>
+
+        <th className="w-[18%] px-6 py-4 text-center font-medium">
+          Status
+        </th>
+      </tr>
+    </thead>
+
+    <tbody>
+      {assessmentInfo
+        .filter((row) => {
+          const term = searchTerm.toLowerCase();
+
+          const matchesSearch =
+            row.student.name.toLowerCase().includes(term) ||
+            row.student.rollNumber.toLowerCase().includes(term) ||
+            row.student.email.toLowerCase().includes(term);
+
+          const matchesStatus =
+            !statusFilter || row.proctoringStatus === statusFilter;
+
+          return matchesSearch && matchesStatus;
+        })
+        .map((row, i) => (
+          <tr
+            key={i}
+            className="border-t border-neutral-800 hover:bg-neutral-800/40 transition-colors"
+          >
+            <td className="px-6 py-4 text-white truncate">
+              {row.student.name}
+            </td>
+
+            <td className="px-6 py-4 text-center text-neutral-300">
+              {row.student.rollNumber}
+            </td>
+
+            <td className="px-6 py-4 text-center text-neutral-300 font-medium">
+              {row.totalMarks}
+            </td>
+
+            <td className="px-6 py-4 text-center">
+              <span className="inline-flex px-3 py-1 rounded-md bg-neutral-800 text-xs text-neutral-300 font-medium">
+                {row.studentIp}
+              </span>
+            </td>
+
+            <td className="px-6 py-4 text-center">
+              <span
+                className="inline-flex px-3 py-1 rounded-md text-xs font-semibold"
+                style={{
+                  backgroundColor:
+                    STATUS_COLORS[row.proctoringStatus] + "22",
+                  color: STATUS_COLORS[row.proctoringStatus],
+                }}
+              >
+                {row.proctoringStatus === "NOT_CHEATED"
+                  ? "HONEST"
+                  : "CHEATED"}
+              </span>
+            </td>
+          </tr>
+        ))}
+    </tbody>
+  </table>
+</div>
 
       <div className="flex justify-between items-center">
         <button

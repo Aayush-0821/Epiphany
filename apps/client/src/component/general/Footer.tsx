@@ -90,7 +90,7 @@ export default function Footer() {
           </h4>
           <ul className={`space-y-2 ${Colors.text.secondary}`}>
             <li>
-              <p>Email : sales_support@bitwiselearn.com</p>
+              <p>Email : vatsayush67@gmail.com</p>
             </li>
             <li>
               <p>Phone : +91 9787777547</p>
@@ -104,7 +104,7 @@ export default function Footer() {
       <div
         className={`mt-8 pt-3 border-t ${Colors.background.primary} text-center text-sm ${Colors.text.secondary}`}
       >
-        &copy; {new Date().getFullYear()} Bitwise Learn. All rights reserved.
+        &copy; {new Date().getFullYear()} Epiphany. All rights reserved.
       </div>
     </footer>
   );

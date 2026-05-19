@@ -22,8 +22,8 @@ const V1HomeNav = () => {
         <div className="text-4xl font-semibold">
           <Link href="/">
             <button className="cursor-pointer">
-              <span className="text-primaryBlue">B</span>
-              <span>itwise</span> Learn
+              <span className="text-primaryBlue">E</span>
+              <span>piphany</span>
             </button>
           </Link>
         </div>
@@ -38,9 +38,6 @@ const V1HomeNav = () => {
           </Link>
           <Link href="/contact" className="hover:text-blue-400 transition">
             Contact
-          </Link>
-          <Link href="/our-services" className="hover:text-blue-400 transition">
-            Services
           </Link>
         </div>
 

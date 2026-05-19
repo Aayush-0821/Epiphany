@@ -49,8 +49,8 @@ function Header({ name, email }: { name: string; email: string }) {
         <span className={`text-5xl ${Colors.text.primary}`}>{name}</span>
         <div className="mt-2 text-lg">
           <span className={`${Colors.text.primary}`}>Welcome back to</span>{" "}
-          <span className={`${Colors.text.special}`}>B</span>
-          <span className={`${Colors.text.primary}`}>itwise Learn</span>
+          <span className={`${Colors.text.special}`}>E</span>
+          <span className={`${Colors.text.primary}`}>piphany</span>
         </div>
       </div>
 

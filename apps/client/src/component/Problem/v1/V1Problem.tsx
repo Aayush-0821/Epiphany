@@ -157,14 +157,16 @@ function V1Problem({ data }: any) {
       {/* Right Panel */}
       <div ref={rightPanelRef} className="flex-1 flex flex-col min-w-0">
         {/* Code Editor */}
-        <div style={{ flex: `${editorRatio} 0 0` }} className="min-h-0">
-          <CodeEditor
-            questionId={data.id}
-            setTab={setTab}
-            output={setOutput}
-            template={data.problemTemplates}
-          />
-        </div>
+        {data.problemTemplates && (
+          <div style={{ flex: `${editorRatio} 0 0` }} className="min-h-0">
+            <CodeEditor
+              questionId={data.id}
+              setTab={setTab}
+              output={setOutput}
+              template={data.problemTemplates}
+            />
+          </div>
+        )}
 
         {/* Editor Resize */}
         <div

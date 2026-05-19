@@ -104,8 +104,8 @@ export default function SideBar() {
             <span className="text-2xl font-bold text-primaryBlue">B</span>
           ) : (
             <h1 className="text-xl font-semibold tracking-wide">
-              <span className="text-primaryBlue">B</span>
-              itwise <span className="opacity-80">Learn</span>
+              <span className="text-primaryBlue">E</span>
+              piphany
             </h1>
           )}
         </div>

@@ -3,10 +3,10 @@ export function AboutHeader() {
     <section className="border-b border-neutral-800 bg-black/40 py-16 sm:py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <span className="inline-block rounded-full border border-neutral-600 px-4 py-1.5 text-center text-xs font-medium uppercase tracking-wider text-neutral-400">
-          Bitwise-Learn focus
+          Epiphany-Learn focus
         </span>
         <h1 className="title-react mt-4 text-center text-3xl font-bold text-white sm:text-4xl">
-          Bitwise-Learn is built for placement & industry-ready courses
+          Epiphany-Learn is built for placement & industry-ready courses
         </h1>
         <p className="mx-auto mt-4 max-w-3xl text-center text-lg text-neutral-400">
           We combine learning technology with placement support and industry-aligned curricula so students don’t just complete courses—they become job-ready and get the right opportunities.

@@ -2,7 +2,7 @@ const HIGHLIGHTS = [
   {
     title: "Placement-focused learning",
     description:
-      "Bitwise-Learn is built to make you placement-ready. From resume-building and interview prep to company-specific mock rounds and placement drives, we align learning with what recruiters look for.",
+      "Epiphany is built to make you placement-ready. From resume-building and interview prep to company-specific mock rounds and placement drives, we align learning with what recruiters look for.",
     icon: "briefcase",
   },
   {

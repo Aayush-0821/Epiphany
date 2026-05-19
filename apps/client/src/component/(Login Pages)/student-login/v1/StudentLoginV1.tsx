@@ -141,13 +141,11 @@ export default function StudentLoginV1() {
           variants={slideUp}
           className="text-3xl text-center md:text-left"
         >
-          <span className="text-primaryBlue font-bold">B</span>
-          <span className="font-bold text-white">itwise</span>{" "}
-          <span className="text-white">Learn</span>
-        </motion.h1>
+          <span className="text-primaryBlue font-bold">E</span>
+          <span className="font-bold text-white">piphany</span>{" "}        </motion.h1>
 
         <motion.div
-          key={step} // 🔥 THIS IS THE FIX
+          key={step} // THIS IS THE FIX
           variants={slideUp}
           initial="hidden"
           animate="show"

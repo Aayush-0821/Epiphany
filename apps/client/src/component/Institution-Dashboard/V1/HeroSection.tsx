@@ -37,7 +37,7 @@ function Header() {
 
         <p className={`mt-2 text-lg ${Colors.text.primary}`}>
           Enjoy managing{" "}
-          <span className={Colors.text.special}>Bitwise Learn</span>
+          <span className={Colors.text.special}>Epiphany</span>
         </p>
       </div>
 

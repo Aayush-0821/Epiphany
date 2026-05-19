@@ -13,6 +13,14 @@ const transporter = nodemailer.createTransport({
   },
 });
 
+transporter.verify((error, success) => {
+  if (error) {
+    console.log("SMTP ERROR:", error);
+  } else {
+    console.log("SMTP READY");
+  }
+});
+
 interface OTPEntry {
   otp: string;
   expiresAt: number;
@@ -73,9 +81,9 @@ export async function handleSendMail(
   );
 
   await transporter.sendMail({
-    from: `"Bitwise Learn" <${process.env.EMAIL_USER}>`,
+    from: `"Epiphany" <${process.env.EMAIL_USER}>`,
     to: email,
-    subject: "Your Bitwise Learn Password",
+    subject: "Your Epiphany Password",
     html: template,
   });
   return true;
@@ -93,7 +101,7 @@ export async function handleSendOTPMail(
 
   if (templateId === "welcome") {
     template = WELCOME_EMAIL.replace("{VERIFICATION_LINK}", "");
-    subject = "Welcome to Bitwise Learn";
+    subject = "Welcome to Epiphany";
   } else if (templateId === "email-otp-verification") {
     template = VERIFY_OTP.replace("{OTP}", otp);
     subject = "Your Email Verification OTP";
@@ -105,7 +113,7 @@ export async function handleSendOTPMail(
   }
 
   await transporter.sendMail({
-    from: `"Bitwise Learn" <${process.env.EMAIL_USER}>`,
+    from: `"Epiphany" <${process.env.EMAIL_USER}>`,
     to: email,
     subject: subject,
     html: template,
@@ -126,7 +134,7 @@ export async function handleSendContactEmail(
     <p>${message}</p>
   `;
   await transporter.sendMail({
-    from: `"Bitwise Learn Contact" <${process.env.EMAIL_USER}>`,
+    from: `"Epiphany Contact" <${process.env.EMAIL_USER}>`,
     to: process.env.EMAIL_USER,
     replyTo: email,
     subject: `New Contact Message from ${name}`,

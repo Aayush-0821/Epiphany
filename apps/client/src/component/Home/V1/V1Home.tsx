@@ -298,7 +298,7 @@ function V1Home() {
               <div className="text-white/70 text-base leading-relaxed max-w-xl mb-8">
                 <p>
                   We transform aspiring coders into job-ready developers.
-                  Bitwise Learn guides you through the journey from beginner to
+                  Epiphany guides you through the journey from beginner to
                   industry professional with well-planned courses, hands-on
                   practice, and personalized mentorship.
                 </p>
@@ -396,9 +396,9 @@ function V1Home() {
           </div>
         </section>
 
-        <section className="bg-black/90">
+        {/* <section className="bg-black/90">
           <Contributors />
-        </section>
+        </section> */}
 
         {/* ================= BLACK → BLUE FADE ================= */}
         <div className="h-64 bg-linear-to-b from-black via-zinc/900 to-zinc-800" />
@@ -437,7 +437,7 @@ function V1Home() {
               className="text-white/80 text-sm md:text-base mb-10"
             >
               Join thousands of students who have transformed their lives with
-              Bitwise Learn.
+              Epiphany.
             </motion.p>
 
             {/* Buttons */}

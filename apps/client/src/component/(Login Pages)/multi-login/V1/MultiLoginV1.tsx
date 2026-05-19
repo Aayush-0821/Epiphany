@@ -161,9 +161,8 @@ export default function AdminLoginV1() {
       {/* LEFT */}
       <div className="flex-1 flex flex-col px-6 py-10 md:p-16">
         <h1 className="text-3xl mb-10">
-          <span className="text-primaryBlue font-bold">B</span>
-          <span className="font-bold text-white">itwise</span>{" "}
-          <span className="text-white">Learn</span>
+          <span className="text-primaryBlue font-bold">E</span>
+          <span className="font-bold text-white">piphany</span>{" "}
         </h1>
 
         <motion.div

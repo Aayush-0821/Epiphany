@@ -49,6 +49,7 @@ export default function CodeEditor({
     ? normalizeLanguage(template[0].language)
     : "python";
 
+  console.log( template[0].defaultCode);
   const defaultCode = template?.length ? template[0].defaultCode : "";
 
   const [language, setLanguage] = useState(defaultLang);

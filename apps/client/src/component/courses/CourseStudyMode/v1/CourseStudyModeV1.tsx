@@ -25,7 +25,7 @@ export default function CourseStudyModeV1({
   }, []);
 
   return (
-    <div className="relative min-h-screen bg-[#121313] p-4 flex flex-col gap-4 overflow-hidden">
+    <div className="relative h-screen bg-[#121313] p-4 flex flex-col gap-4 overflow-hidden">
       {/* OVERLAY */}
       {isOpen && (
         <div
@@ -99,11 +99,21 @@ export default function CourseStudyModeV1({
       </div>
 
       {/* CONTENT */}
-      <div className="flex flex-col lg:flex-row gap-4 flex-1 relative z-10">
+      {/* CONTENT */}
+      <div className="flex flex-col lg:flex-row gap-4 flex-1 min-h-0 relative z-10 overflow-hidden">
         {/* VIDEO */}
         <motion.div
           layout
-          className="flex-3 bg-[#1E1E1E] rounded-xl overflow-hidden"
+          className="
+      w-full
+      lg:basis-[72%]
+      lg:shrink-0
+      min-w-0
+      min-h-0
+      bg-[#1E1E1E]
+      rounded-xl
+      overflow-hidden
+    "
           initial={{ scale: 0.92 }}
           animate={{ scale: 1 }}
           transition={{ duration: 0.4, ease: "easeInOut" }}
@@ -114,7 +124,17 @@ export default function CourseStudyModeV1({
         {/* NOTES */}
         <motion.div
           layout
-          className="flex-[1.3] bg-[#1E1E1E] rounded-xl overflow-hidden"
+          className="
+      w-full
+      lg:basis-[28%]
+      min-w-0
+      min-h-0
+      bg-[#1E1E1E]
+      rounded-xl
+      overflow-hidden
+      flex
+      flex-col
+    "
           initial={{ x: 80, opacity: 0 }}
           animate={{ x: 0, opacity: 1 }}
           transition={{ duration: 0.45, ease: "easeInOut" }}

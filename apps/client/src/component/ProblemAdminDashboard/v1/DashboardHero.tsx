@@ -109,7 +109,7 @@ function HeroSection({ showForm, setShowForm }: any) {
         <p className={`${Colors.text.primary} text-lg`}>
           Enjoy managing{" "}
           <span className={`${Colors.text.special} font-semibold`}>
-            Bitwise Learn
+            Epiphany
           </span>
         </p>
 

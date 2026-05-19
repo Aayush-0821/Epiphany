@@ -5,6 +5,9 @@ import { Klee_One } from "next/font/google";
 import { CheckCircle2, Mail, Phone } from "lucide-react";
 import { motion, Variants } from "framer-motion";
 import Footer from "@/component/general/Footer";
+import { useState } from "react";
+import { sendComplaint } from "@/api/contact/sendComplaint";
+import toast from "react-hot-toast";
 
 const kleeOne = Klee_One({
   subsets: ["latin"],
@@ -30,10 +33,34 @@ const fadeUp: Variants = {
 };
 
 export default function ContactV1() {
-  async function getFormData(formData: FormData) {
-    const name = formData.get("name");
-    const email = formData.get("email");
-    const message = formData.get("message");
+  const [loading, setLoading] = useState(false);
+
+  async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
+    e.preventDefault();
+
+    const form = e.currentTarget;
+
+    try {
+      setLoading(true);
+
+      const formData = new FormData(e.currentTarget);
+
+      const payload = {
+        name: formData.get("name") as string,
+        email: formData.get("email") as string,
+        message: formData.get("message") as string,
+      };
+
+      await sendComplaint(payload);
+
+      toast.success("Message sent successfully!");
+
+      form.reset();
+    } catch (error: any) {
+      toast.error(error.message || "Failed to send message");
+    } finally {
+      setLoading(false);
+    }
   }
 
   return (
@@ -68,7 +95,7 @@ export default function ContactV1() {
         >
           {/* FORM */}
           <motion.div variants={fadeUp} className="w-full max-w-md">
-            <form action={getFormData} className="space-y-6">
+            <form onSubmit={handleSubmit} className="space-y-6">
               {[
                 {
                   label: "Name",
@@ -113,10 +140,11 @@ export default function ContactV1() {
               <div className="flex justify-center pt-4">
                 <button
                   type="submit"
+                  disabled={loading}
                   className="px-10 mb-10 py-3 rounded-xl bg-primaryBlue text-black font-semibold
                     hover:bg-blue-500 transition shadow-[0_8px_25px_rgba(59,130,246,0.4)]"
                 >
-                  Connect with us
+                  {loading? "Sending..." : "Connect with us"}
                 </button>
               </div>
             </form>
@@ -161,11 +189,11 @@ export default function ContactV1() {
             <div className="flex flex-col sm:flex-row gap-6 justify-center text-white/80">
               <div className="flex items-center gap-2">
                 <Mail size={18} />
-                <span>johndoe@example.com</span>
+                <span>vatsayush67@gmail.com</span>
               </div>
               <div className="flex items-center gap-2">
                 <Phone size={18} />
-                <span>+91 987 8762 876</span>
+                <span>+91 84451 84150</span>
               </div>
             </div>
           </motion.div>

@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 
 export default function NotesPanel({ loading }: { loading: boolean }) {
   return (
-    <div className="h-full flex flex-col bg-[#1E1E1E] rounded-xl overflow-hidden">
+    <div className="h-full min-h-0 flex flex-col bg-[#1E1E1E] rounded-xl overflow-hidden">
       {/* NOTES NAVBAR */}
       <div className="flex items-center justify-between px-4 py-3 border-b border-white/10">
         {loading ? (
@@ -25,7 +25,7 @@ export default function NotesPanel({ loading }: { loading: boolean }) {
       </div>
 
       {/* NOTES CONTENT */}
-      <div className="flex-1 overflow-y-auto p-4 space-y-4 text-sm text-gray-400 leading-relaxed">
+      <div className="flex-1 min-h-0 overflow-y-auto overflow-x-hidden p-4 space-y-4 text-sm text-gray-400 leading-relaxed break-words">
         {loading ? (
           <>
             <div className="space-y-2 animate-pulse">
@@ -70,7 +70,7 @@ export default function NotesPanel({ loading }: { loading: boolean }) {
               <h3 className="text-gray-200 font-semibold mb-1">
                 Basic HTML Document
               </h3>
-              <pre className="bg-[#121313] p-3 rounded-md text-xs text-gray-300 overflow-x-auto">
+              <pre className="bg-[#121313] p-3 rounded-md text-xs text-gray-300 overflow-x-auto whitespace-pre-wrap wrap-break-words">
                 {`<!DOCTYPE html>
 <html>
   <head>

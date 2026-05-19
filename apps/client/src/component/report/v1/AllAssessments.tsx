@@ -131,7 +131,6 @@ function AllAssessments() {
               <th className="px-4 py-3">Section Time</th>
               <th className="px-4 py-3">Status</th>
               <th className="px-4 py-3 text-right">Action</th>
-              <th className="px-4 py-3">report</th>
             </tr>
           </thead>
 
@@ -234,35 +233,6 @@ function AllAssessments() {
                       >
                         View
                       </button>
-                    )}
-                  </td>
-                  <td className="px-4 py-3 text-sm text-gray-700">
-                    {assessment.status === "ENDED" ? (
-                      <>
-                        {assessment.reportStatus === "PROCESSED" ? (
-                          <Link
-                            href={assessment.report}
-                            target="_blank"
-                            className="inline-flex items-center gap-1 rounded-md bg-blue-600 px-3 py-1.5 text-sm font-medium text-white hover:bg-blue-700 transition"
-                          >
-                            View Report
-                          </Link>
-                        ) : assessment.reportStatus === "NOT_REQUESTED" ? (
-                          <button
-                            onClick={() => handleReportRequest(assessment.id)}
-                            className="rounded-md border border-blue-600 px-3 py-1.5 text-sm font-medium text-blue-600 hover:bg-blue-50 transition"
-                          >
-                            Request Report
-                          </button>
-                        ) : (
-                          <span className="inline-flex items-center gap-2 text-yellow-600">
-                            <span className="h-2 w-2 animate-pulse rounded-full bg-yellow-500" />
-                            Under processing
-                          </span>
-                        )}
-                      </>
-                    ) : (
-                      <span className="text-gray-400">—</span>
                     )}
                   </td>
                 </tr>

@@ -1,10 +1,10 @@
 import React from "react";
-import HomeV2 from "./V2/HomeV2";
+import V1Home from "./V1/V1Home"
 
 function Home() {
   return (
     <div>
-      <HomeV2 />
+      <V1Home />
     </div>
   );
 }

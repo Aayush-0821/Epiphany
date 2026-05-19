@@ -231,7 +231,7 @@ function CodeCompiler() {
             <Image src={logo} alt="Logo" height={40} />
           </div>
           <h1 className="font-semibold text-xl tracking-wide">
-            Bitwise Learn Compiler
+            Epiphany Compiler
           </h1>
         </div>
 

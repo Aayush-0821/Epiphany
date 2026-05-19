@@ -653,19 +653,6 @@ function SectionNav({
           </div>
         ))}
       </nav>
-      {/*  CERTIFICATE BUTTON */}
-      {isCourseCompleted && (
-        <div className="absolute bottom-4 right-4">
-          <button
-            className={`px-4 py-2 rounded-lg shadow-md font-medium
-          ${Colors.background.special} ${Colors.text.primary}
-          hover:scale-105 transition cursor-pointer`}
-            onClick={onCertificate}
-          >
-            {generatingCertificate ? "generating..." : "Get Certificate"}
-          </button>
-        </div>
-      )}
     </div>
   );
 }

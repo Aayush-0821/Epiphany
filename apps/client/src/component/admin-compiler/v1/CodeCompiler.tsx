@@ -228,10 +228,10 @@ function CodeCompiler() {
           <div
             className={`h-7 w-7 flex items-center justify-center rounded ${Colors.background.heroSecondary} font-bold`}
           >
-            B
+            E
           </div>
           <h1 className="font-semibold text-xl tracking-wide">
-            Bitwise Learn Compiler
+            Epiphany Compiler
           </h1>
         </div>
 
