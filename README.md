@@ -1,15 +1,15 @@
-## BitwiseLearn – Centralized Learning & Institution Management Platform
+## Epiphany – Centralized Learning & Institution Management Platform
 
 ---
 
 ### 1. Executive Summary
 
-BitwiseLearn is a full-stack, web-based learning and institution management platform developed to digitize and streamline administrative and academic operations within educational organizations. The platform provides a centralized system for managing users, students, batches, vendors, and institutes while enforcing strict role-based access control to ensure security and data integrity.
-The project is designed with scalability, modularity, and maintainability as core principles. By leveraging modern web technologies and industry-standard architectural patterns, BitwiseLearn offers a robust solution that can adapt to the evolving needs of educational institutions.
+Epiphany is a full-stack, web-based learning and institution management platform developed to digitize and streamline administrative and academic operations within educational organizations. The platform provides a centralized system for managing users, students, batches, vendors, and institutes while enforcing strict role-based access control to ensure security and data integrity.
+The project is designed with scalability, modularity, and maintainability as core principles. By leveraging modern web technologies and industry-standard architectural patterns, Epiphany offers a robust solution that can adapt to the evolving needs of educational institutions.
 
 ### 2. Project Objectives
 
-The primary objectives of BitwiseLearn are:
+The primary objectives of Epiphany are:
 
 - To design and implement a centralized platform for managing institutional data
 - To provide secure authentication and authorization using role-based access control
@@ -19,7 +19,7 @@ The primary objectives of BitwiseLearn are:
 
 ```
 Directory structure:
-└── bitwiselearn20-bitwise-learn/
+└── Epiphany/
     ├── README.md
     ├── docker-compose.backend.yml
     ├── docker-compose.frontend.yml
